@@ -39,3 +39,15 @@ html[data-theme="light"]{--bg:#f5f8fa;--bg-alt:#eaf0f3;--surface:#fff;--surface-
 .edu-screen figcaption{position:absolute;z-index:2;left:22px;top:20px;padding:8px 11px;color:#61e5ff;border:1px solid rgba(97,229,255,.28);border-radius:4px;background:rgba(8,12,20,.86);font:600 9px/1 var(--mono);letter-spacing:.1em}
 @media(max-width:991px){.edu-screen{height:420px}.edu-screen img{max-height:376px}}
 @media(max-width:576px){.edu-screen{height:310px;padding:18px 55px 14px}.edu-screen img{max-height:278px;border-radius:12px}.edu-screen figcaption{left:14px;top:13px;font-size:8px}}
+
+/* Lumen live product captures */
+.web-preview{position:relative;width:100%;height:470px;margin:0;padding:48px 34px 34px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 78% 20%,rgba(49,216,244,.18),transparent 34%),linear-gradient(145deg,#0b1f2a,#071118 72%)}
+.web-preview:before{content:"";position:absolute;width:390px;height:390px;right:-185px;top:-205px;border:1px solid rgba(98,200,224,.16);border-radius:50%;box-shadow:0 0 0 64px rgba(98,200,224,.025)}
+.browser-shot{position:relative;z-index:1;width:100%;max-width:650px;overflow:hidden;border:1px solid #496474;border-radius:10px;background:#eef5f8;box-shadow:0 28px 58px rgba(0,0,0,.5)}
+.browser-shot img{width:100%;aspect-ratio:1.44;object-fit:cover;object-position:top}
+.browser-bar{height:32px;padding:0 11px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #bacbd3;background:#e2ebef}
+.browser-bar i{width:7px;height:7px;border-radius:50%;background:#ff6b65}.browser-bar i:nth-child(2){background:#f2bf4a}.browser-bar i:nth-child(3){background:#57c67a}
+.browser-bar span{max-width:70%;margin-left:7px;overflow:hidden;color:#58707b;font:500 8px/1 var(--mono);text-overflow:ellipsis;white-space:nowrap}
+.web-preview figcaption{position:absolute;z-index:2;left:22px;top:18px;padding:8px 11px;color:#61e5ff;border:1px solid rgba(97,229,255,.28);border-radius:4px;background:rgba(8,12,20,.86);font:600 9px/1 var(--mono);letter-spacing:.1em}
+@media(max-width:991px){.web-preview{height:420px;padding:44px 42px 28px}.browser-shot{max-width:500px}}
+@media(max-width:576px){.web-preview{height:310px;padding:48px 22px 24px}.browser-bar{height:27px}.web-preview figcaption{left:14px;top:13px;font-size:8px}}
