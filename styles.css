@@ -509,7 +509,7 @@ html[data-theme="dark"] .sun-icon, html[data-theme="light"] .moon-icon { display
 .web-preview { position: relative; width: 100%; height: 560px; margin: 0; padding: 62px 34px 44px; display: grid; place-items: center; overflow: hidden; background: radial-gradient(circle at 78% 18%, rgba(85, 215, 240, .16), transparent 36%), linear-gradient(145deg, #0a222c, #071117 72%); }
 .web-preview::before { position: absolute; right: -180px; top: -205px; width: 390px; height: 390px; content: ""; border: 1px solid rgba(98, 200, 224, .16); border-radius: 50%; box-shadow: 0 0 0 64px rgba(98, 200, 224, .025); }
 .browser-shot { position: relative; z-index: 1; width: 100%; max-width: 650px; overflow: hidden; border: 1px solid #496474; border-radius: 10px; background: #eef5f8; box-shadow: 0 28px 58px rgba(0, 0, 0, .5); }
-.browser-shot img { width: 100%; aspect-ratio: 1.44; object-fit: cover; object-position: top; }
+.browser-shot img { width: 100%; height: auto; aspect-ratio: 1.44; object-fit: contain; object-position: top; }
 .browser-bar { height: 32px; padding: 0 11px; display: flex; align-items: center; gap: 6px; border-bottom: 1px solid #bacbd3; background: #e2ebef; }
 .browser-bar i { width: 7px; height: 7px; border-radius: 50%; background: #ff6b65; }
 .browser-bar i:nth-child(2) { background: #f2bf4a; }
