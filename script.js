@@ -10,7 +10,7 @@ function applyTheme(theme, save = false) {
 
   themeButton?.setAttribute('aria-pressed', String(light));
   themeButton?.setAttribute('aria-label', `Switch to ${light ? 'dark' : 'light'} mode`);
-  themeColor?.setAttribute('content', light ? '#f5f8fa' : '#0c1015');
+  themeColor?.setAttribute('content', light ? '#f5f7fc' : '#101827');
 
   if (save) {
     try {
@@ -21,7 +21,7 @@ function applyTheme(theme, save = false) {
   }
 }
 
-applyTheme(root.dataset.theme || 'dark');
+applyTheme(root.dataset.theme || 'light');
 themeButton?.addEventListener('click', () => {
   applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true);
 });
