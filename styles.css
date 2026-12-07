@@ -517,6 +517,11 @@ html[data-theme="dark"] .sun-icon, html[data-theme="light"] .moon-icon { display
 .browser-bar span { max-width: 70%; margin-left: 7px; overflow: hidden; color: #58707b; font: 500 8px/1 var(--mono); text-overflow: ellipsis; white-space: nowrap; }
 .web-preview figcaption, .edu-screen figcaption { position: absolute; z-index: 2; top: 20px; left: 22px; padding: 8px 11px; color: #79e8fc; border: 1px solid rgba(97, 229, 255, .28); border-radius: 5px; background: rgba(8, 12, 20, .86); font: 700 8px/1 var(--mono); letter-spacing: .1em; }
 
+.ticketflow-screen { background: radial-gradient(circle at 78% 18%, rgba(171, 78, 255, .2), transparent 38%), linear-gradient(145deg, #1a0b2d, #090711 72%); }
+.ticketflow-screen::before { border-color: rgba(190, 119, 255, .18); box-shadow: 0 0 0 64px rgba(190, 119, 255, .03); }
+.ticketflow-screen .browser-shot { border-color: #674879; }
+.ticketflow-screen figcaption { color: #efadff; border-color: rgba(219, 137, 255, .32); }
+
 .ticketflow-preview { position: relative; width: 100%; height: 100%; min-height: 560px; margin: 0; overflow: hidden; background: #17051f; }
 .ticketflow-preview::after { position: absolute; inset: 0; content: ""; background: linear-gradient(90deg, rgba(20, 4, 29, .94) 4%, rgba(20, 4, 29, .43) 72%), linear-gradient(0deg, rgba(20, 4, 29, .55), transparent 55%); }
 .ticketflow-preview > img { width: 100%; height: 100%; min-height: inherit; object-fit: cover; object-position: 60% center; }
