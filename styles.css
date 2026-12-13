@@ -471,7 +471,7 @@ html[data-theme="dark"] .sun-icon, html[data-theme="light"] .moon-icon { display
 
 .ticketflow-preview { position: relative; width: 100%; height: 100%; min-height: 560px; margin: 0; overflow: hidden; background: #17051f; }
 .ticketflow-preview::after { position: absolute; inset: 0; content: ""; background: linear-gradient(90deg, rgba(20, 4, 29, .94) 4%, rgba(20, 4, 29, .43) 72%), linear-gradient(0deg, rgba(20, 4, 29, .55), transparent 55%); }
-.ticketflow-preview > img { width: 100%; height: 100%; min-height: inherit; object-fit: cover; object-position: 60% center; }
+.ticketflow-preview > img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; object-position: center top; }
 .ticketflow-preview figcaption { position: absolute; z-index: 2; top: 20px; left: 22px; padding: 8px 11px; color: #ffaadf; border: 1px solid rgba(255, 130, 204, .35); border-radius: 5px; background: rgba(20, 4, 29, .82); font: 700 8px/1 var(--mono); letter-spacing: .1em; }
 .ticketflow-preview-content { position: absolute; z-index: 2; right: 36px; bottom: 48px; left: 36px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; color: #fff; }
 .ticketflow-preview-mark { font: 800 13px/1 var(--mono); letter-spacing: .16em; }
