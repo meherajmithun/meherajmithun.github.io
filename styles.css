@@ -1000,3 +1000,54 @@ footer p, .footer-links a { font-size: 14px; }
 @media (max-width: 374px) {
   .hero-actions { flex-direction: column; }
 }
+
+/* The opening portrait and project links form one clear introduction. */
+.hero-copy h1 { font-weight: 700; line-height: 1.06; letter-spacing: -.062em; }
+.hero-copy h1 span { width: fit-content; position: relative; }
+.hero-copy h1 span::after { position: absolute; right: 0; bottom: -.12em; left: 0; height: 4px; content: ""; border-radius: 4px; background: var(--accent); opacity: .35; }
+.profile-stage { max-width: 460px; }
+.profile-stage::before { top: -16px; right: -16px; width: 62%; height: 76%; border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line)); background: var(--accent-soft); }
+.profile-box { height: 510px; border-radius: 96px 18px 18px 18px; }
+.profile-box img { transform: scale(1.12); transform-origin: center 42%; }
+.profile-box::after { background: linear-gradient(to top, rgba(10, 22, 42, .82), transparent 34%); }
+.profile-caption { position: absolute; z-index: 2; right: 0; bottom: 0; left: 0; padding: 24px 26px; border: 0; border-radius: 0 0 18px 18px; background: transparent; box-shadow: none; color: #fff; }
+.profile-caption strong { font-family: var(--display); font-size: 17px; font-weight: 600; }
+.profile-caption span { color: #dbe5f6; font-size: 14px; }
+.profile-caption a { color: #fff; background: rgba(255, 255, 255, .18); }
+.profile-caption a:hover { color: #17243b; background: #fff; }
+.engineering-brief { margin-top: 66px; padding: 0 26px; border: 1px solid #314666; border-radius: 18px; background: #17263e; box-shadow: 0 20px 48px rgba(15, 30, 58, .12); }
+.engineering-brief > p { padding: 26px 20px 26px 0; color: #c7d5ea; }
+.engineering-brief .section-kicker { color: #a9c1ff; }
+.engineering-brief a { color: #f5f8ff; border-color: rgba(218, 230, 250, .14); }
+.engineering-brief a:hover { background: rgba(164, 190, 255, .1); }
+.engineering-brief a > i:first-child { color: #73ddc6; }
+.engineering-brief a > i:last-child { color: #a9c1ff; }
+.engineering-brief small { color: #c2d0e4; }
+@media (max-width: 991px) {
+  .profile-stage { max-width: 460px; }
+  .profile-box { height: 500px; }
+  .engineering-brief { padding: 0 22px; }
+  .engineering-brief a:first-of-type { border-left: 0; }
+}
+@media (max-width: 575px) {
+  .hero-copy h1 { font-size: clamp(39px, 10.6vw, 58px); }
+  .profile-stage { max-width: 340px; margin: 8px auto 0; }
+  .profile-box { height: 380px; border-top-left-radius: 72px; }
+  .profile-caption { padding: 20px; }
+  .profile-caption strong { font-size: 14px; }
+  .profile-caption span { font-size: 12px; }
+  .engineering-brief { margin-top: 38px; padding: 0 20px; }
+  .engineering-brief > p { padding: 20px 0; }
+  .engineering-brief a, .engineering-brief a:first-of-type { padding: 18px 0; border-top: 1px solid rgba(218, 230, 250, .14); }
+}
+
+/* Give each project explanation the same reading order: purpose, use, engineering. */
+.project-summary { margin-bottom: 22px; max-width: 56ch; }
+.project-highlights { margin-bottom: 22px; border-top: 1px solid var(--line); }
+.project-highlights > div { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.project-highlights strong { color: var(--accent); font-size: 13px; font-weight: 700; line-height: 1.5; }
+.project-highlights p { margin: 0; color: var(--muted-strong); font-size: 15px; line-height: 1.55; }
+@media (max-width: 575px) {
+  .project-highlights > div { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
+  .project-highlights p { font-size: 15px; }
+}
