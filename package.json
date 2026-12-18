@@ -5,7 +5,8 @@
   "scripts": {
     "start": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "postbuild": "node -e \"require('node:fs').copyFileSync('Meheraj-CV.pdf', 'dist/Meheraj-CV.pdf')\""
   },
   "devDependencies": {
     "vite": "^7.1.4"

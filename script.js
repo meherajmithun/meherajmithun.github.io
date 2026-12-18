@@ -10,7 +10,7 @@ function applyTheme(theme, save = false) {
 
   themeButton?.setAttribute('aria-pressed', String(light));
   themeButton?.setAttribute('aria-label', `Switch to ${light ? 'dark' : 'light'} mode`);
-  themeColor?.setAttribute('content', light ? '#f5f7fc' : '#101827');
+  themeColor?.setAttribute('content', light ? '#ffffff' : '#101827');
 
   if (save) {
     try {
