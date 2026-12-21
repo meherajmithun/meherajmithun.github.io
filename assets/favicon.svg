@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#2857ed"/><path d="M16 21 7 32l9 11M48 21l9 11-9 11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 16 26 48" fill="none" stroke="#edf3f7" stroke-width="5" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="tile" x1="5" y1="4" x2="59" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#202b3b"/>
+      <stop offset="1" stop-color="#0b111b"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="14" y1="19" x2="50" y2="47" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4f6fa"/>
+      <stop offset="1" stop-color="#aebbd0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="17" fill="url(#tile)"/>
+  <rect x="1" y="1" width="62" height="62" rx="17" fill="none" stroke="#77869d" stroke-opacity=".32" stroke-width="2"/>
+  <path d="m23 22-10 10 10 10M41 22l10 10-10 10" fill="none" stroke="url(#metal)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m36 17-8 30" fill="none" stroke="#a2b9ff" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
